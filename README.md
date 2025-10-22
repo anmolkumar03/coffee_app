@@ -74,4 +74,8 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 📄 License
 
+<<<<<<< HEAD
 This project is licensed under the MIT License - see the `LICENSE.md` file for details.
+=======
+This project is licensed under the MIT License - see the `LICENSE.md` file for details.
+>>>>>>> d45ec3b897346d72c6628daa2167bd64a28979a8
